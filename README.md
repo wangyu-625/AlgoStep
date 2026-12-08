@@ -30,7 +30,7 @@ git pull origin main
 
 ```bash
 git checkout -b feature/your-feature
- git add .
+git add .
 git commit -m "feat: 添加新算法"
 git push origin feature/your-feature
 ```
